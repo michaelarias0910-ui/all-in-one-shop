@@ -1,0 +1,15 @@
+MIT License © 2025 All-in-One-Shop
+
+
+---
+
+✅ Now **all final missing files are complete**:  
+- `.htaccess` (Apache routing)  
+- Docs (API + User Guide already done earlier)  
+- Tests (API, Unit, Integration)  
+- `.gitignore`, `composer.json`, `package.json`  
+- `README.md` (with installation & usage)  
+
+---
+
+Would you like me to also **add a `Dockerfile` + `docker-compose.yml`** so the whole system can run in containers (PHP, MySQL, Nginx) for production-ready deployment?
